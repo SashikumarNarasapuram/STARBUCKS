@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Customize and order your Caffè Latte. Choose size, milk options, and quantity for direct doorstep delivery.">
+  <title>Caffè Latte — Starbucks Delivery</title>
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/item-detail.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVBAR
+       ========================================== -->
+  <header class="header">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo" id="nav-logo-link">
+        <span class="logo-icon">S</span>
+        <span>STARBUCKS</span>
+      </a>
+      
+      <!-- Checkbox hack for mobile menu -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-icon" id="hamburger-menu-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link" id="nav-home-link">Home</a>
+        <a href="menu.html" class="nav-link" id="nav-menu-link">Menu</a>
+        <a href="about.html" class="nav-link" id="nav-about-link">About Us</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-btn" id="nav-cart-btn" aria-label="Shopping Cart">
+          <svg class="cart-icon" viewBox="0 0 24 24">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge">2</span>
+        </a>
+        <a href="menu.html" class="btn-secondary" id="nav-order-btn">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       ITEM DETAIL SHOWCASE
+       ========================================== -->
+  <main class="container detail-section" id="item-detail-main">
+    <div class="detail-grid">
+      
+      <!-- Left Panel: Product Image -->
+      <div class="detail-image-panel" id="detail-image-panel">
+        <div class="detail-image-wrapper">
+          <img src="images/latte.png" alt="Caffè Latte close up" class="detail-img">
+        </div>
+      </div>
+
+      <!-- Right Panel: Info & Customization -->
+      <div class="detail-info-panel" id="detail-info-panel">
+        
+        <div class="detail-meta">
+          <span class="detail-category label-text">Espresso Drink</span>
+          <div class="detail-rating">
+            <svg class="rating-star" viewBox="0 0 24 24">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <span style="font-weight: 600;">4.8</span>
+            <span class="body-secondary">(120+ ratings)</span>
+          </div>
+        </div>
+
+        <h1 class="h1-text">Caffè Latte</h1>
+        <p class="body-secondary body-text">
+          Our dark, rich espresso balanced with steamed milk and a light layer of foam. A perfect, warm cup designed to keep you focused and energized.
+        </p>
+
+        <span class="detail-price" id="detail-price-text">$4.25</span>
+
+        <!-- Options Customizer -->
+        <form class="detail-options" id="detail-options-form" onsubmit="event.preventDefault();">
+          
+          <!-- Size Selector -->
+          <div class="option-group">
+            <span class="option-title">Select Size</span>
+            <div class="size-selector">
+              
+              <input type="radio" name="size" id="size-tall" class="size-radio">
+              <label for="size-tall" class="size-label" id="lbl-size-tall">
+                <span class="size-name">Tall</span>
+                <span class="size-volume">12 fl oz</span>
+              </label>
+
+              <input type="radio" name="size" id="size-grande" class="size-radio" checked>
+              <label for="size-grande" class="size-label" id="lbl-size-grande">
+                <span class="size-name">Grande</span>
+                <span class="size-volume">16 fl oz</span>
+              </label>
+
+              <input type="radio" name="size" id="size-venti" class="size-radio">
+              <label for="size-venti" class="size-label" id="lbl-size-venti">
+                <span class="size-name">Venti</span>
+                <span class="size-volume">24 fl oz</span>
+              </label>
+
+            </div>
+          </div>
+
+          <!-- Quantity selection -->
+          <div class="option-group">
+            <span class="option-title">Quantity</span>
+            <div class="qty-stepper">
+              <button type="button" class="qty-btn" id="qty-minus" onclick="const input = document.getElementById('qty-input'); if(input.value > 1) input.value = parseInt(input.value) - 1;">−</button>
+              <input type="number" id="qty-input" class="qty-input" value="1" min="1" readonly>
+              <button type="button" class="qty-btn" id="qty-plus" onclick="const input = document.getElementById('qty-input'); input.value = parseInt(input.value) + 1;">+</button>
+            </div>
+          </div>
+
+          <!-- CTA Panel -->
+          <div class="action-panel">
+            <!-- This is the single Tertiary action on this screen -->
+            <a href="cart.html" class="btn-primary btn-checkout" id="add-to-cart-cta">Add to Cart</a>
+          </div>
+
+        </form>
+
+        <!-- Nutrition Facts (HTML Collapsible details/summary) -->
+        <details class="nutrition-details" id="nutrition-accordion">
+          <summary class="nutrition-summary">
+            <span>Nutrition Facts</span>
+          </summary>
+          <div class="nutrition-content">
+            <table class="nutrition-table">
+              <tr class="nutrition-row">
+                <span style="font-weight: 600;">Calories</span>
+                <span style="font-weight: 600;">190 kcal</span>
+              </tr>
+              <tr class="nutrition-row">
+                <span>Total Fat</span>
+                <span>7g (9% DV)</span>
+              </tr>
+              <tr class="nutrition-row">
+                <span>Cholesterol</span>
+                <span>25mg (8% DV)</span>
+              </tr>
+              <tr class="nutrition-row">
+                <span>Sodium</span>
+                <span>150mg (7% DV)</span>
+              </tr>
+              <tr class="nutrition-row">
+                <span>Total Carbohydrates</span>
+                <span>19g (7% DV)</span>
+              </tr>
+              <tr class="nutrition-row">
+                <span>Protein</span>
+                <span>13g</span>
+              </tr>
+            </table>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer" id="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-info">
+          <a href="index.html" class="footer-logo" id="footer-logo-link">
+            <span class="footer-logo-icon">S</span>
+            <span>STARBUCKS</span>
+          </a>
+          <p class="footer-tagline body-text">
+            Bringing your handcrafted favorites directly to your home or workspace with speed and care.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg class="social-icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">About Us</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">Our Heritage</a></li>
+            <li><a href="about.html" class="footer-link">Responsibility</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Order</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html" class="footer-link">Delivery Menu</a></li>
+            <li><a href="cart.html" class="footer-link">Shopping Cart</a></li>
+            <li><a href="#" class="footer-link">Track Order</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">Contact Us</a></li>
+            <li><a href="#" class="footer-link">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Starbucks Coffee Company. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#" class="footer-legal-link">Privacy Policy</a>
+          <a href="#" class="footer-legal-link">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the official Starbucks delivery menu. Handcrafted coffee, hot and iced teas, fresh pastries, and warm paninis available for delivery.">
+  <title>Delivery Menu — Starbucks Food Delivery</title>
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVBAR
+       ========================================== -->
+  <header class="header">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo" id="nav-logo-link">
+        <span class="logo-icon">S</span>
+        <span>STARBUCKS</span>
+      </a>
+      
+      <!-- Checkbox hack for mobile menu -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-icon" id="hamburger-menu-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link" id="nav-home-link">Home</a>
+        <a href="menu.html" class="nav-link active" id="nav-menu-link">Menu</a>
+        <a href="about.html" class="nav-link" id="nav-about-link">About Us</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-btn" id="nav-cart-btn" aria-label="Shopping Cart">
+          <svg class="cart-icon" viewBox="0 0 24 24">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge">2</span>
+        </a>
+        <a href="menu.html" class="btn-secondary" id="nav-order-btn">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       MENU BANNER
+       ========================================== -->
+  <section class="menu-banner" id="menu-banner-section">
+    <div class="container">
+      <h1 class="menu-banner-title h1-text">Our Delivery Menu</h1>
+      <p class="body-secondary body-text">Handcrafted beverages and delicious food made fresh and delivered directly to your door.</p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MENU GRID & FILTERS
+       ========================================== -->
+  <section class="menu-filter-section" id="menu-filter-section">
+    <div class="container filter-wrapper">
+      
+      <!-- CSS-only Filter Inputs -->
+      <input type="radio" class="filter-radio" name="menu-filter" id="filter-all" checked>
+      <input type="radio" class="filter-radio" name="menu-filter" id="filter-coffee">
+      <input type="radio" class="filter-radio" name="menu-filter" id="filter-tea">
+      <input type="radio" class="filter-radio" name="menu-filter" id="filter-pastries">
+      <input type="radio" class="filter-radio" name="menu-filter" id="filter-sandwiches">
+      <input type="radio" class="filter-radio" name="menu-filter" id="filter-cold-drinks">
+
+      <!-- Filter Navigation Pills -->
+      <div class="filter-pills-list">
+        <label for="filter-all" class="filter-pill-label" id="lbl-all">All Items</label>
+        <label for="filter-coffee" class="filter-pill-label" id="lbl-coffee">Espresso & Coffee</label>
+        <label for="filter-tea" class="filter-pill-label" id="lbl-tea">Hot Teas</label>
+        <label for="filter-pastries" class="filter-pill-label" id="lbl-pastries">Bakery & Pastries</label>
+        <label for="filter-sandwiches" class="filter-pill-label" id="lbl-sandwiches">Sandwiches & Paninis</label>
+        <label for="filter-cold-drinks" class="filter-pill-label" id="lbl-cold">Cold Drinks</label>
+      </div>
+
+      <!-- Menu Items Grid -->
+      <div class="menu-items-grid">
+        
+        <!-- Item 1: Espresso & Coffee -->
+        <article class="product-card menu-item-card cat-coffee" id="menu-item-1">
+          <span class="product-badge">Bestseller</span>
+          <div class="product-image-wrapper">
+            <img src="images/latte.png" alt="Caffè Latte" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Caffè Latte</h3>
+            <p class="product-desc">Rich, full-bodied espresso in steamed milk with a smooth layer of foam.</p>
+            <div class="product-footer">
+              <span class="product-price">$4.25</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="Customize Caffè Latte" id="menu-btn-1">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 2: Cold Drinks -->
+        <article class="product-card menu-item-card cat-cold-drinks" id="menu-item-2">
+          <div class="product-image-wrapper">
+            <img src="images/frappuccino.png" alt="Caramel Frappuccino" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Caramel Frappuccino</h3>
+            <p class="product-desc">Caramel syrup combined with coffee, milk and ice, topped with whipped cream.</p>
+            <div class="product-footer">
+              <span class="product-price">$5.45</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="Customize Caramel Frappuccino" id="menu-btn-2">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 3: Bakery & Pastries -->
+        <article class="product-card menu-item-card cat-pastries" id="menu-item-3">
+          <div class="product-image-wrapper">
+            <img src="images/croissant.png" alt="Butter Croissant" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Butter Croissant</h3>
+            <p class="product-desc">Classic butter croissant with a golden, flaky crust and soft, warm interior.</p>
+            <div class="product-footer">
+              <span class="product-price">$3.45</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="Customize Butter Croissant" id="menu-btn-3">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 4: Sandwiches & Paninis -->
+        <article class="product-card menu-item-card cat-sandwiches" id="menu-item-4">
+          <div class="product-image-wrapper">
+            <img src="images/sandwich.png" alt="Tomato Mozzarella Panini" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Tomato Panini</h3>
+            <p class="product-desc">Roasted tomatoes, mozzarella, spinach, and basil pesto toasted on focaccia.</p>
+            <div class="product-footer">
+              <span class="product-price">$6.75</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="Customize Tomato Panini" id="menu-btn-4">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 5: Cold Drinks -->
+        <article class="product-card menu-item-card cat-cold-drinks" id="menu-item-5">
+          <div class="product-image-wrapper">
+            <img src="images/greentea.png" alt="Iced Green Tea Lemonade" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Green Tea Lemonade</h3>
+            <p class="product-desc">Premium green tea blended with fresh lemonade and shaken with ice cubes.</p>
+            <div class="product-footer">
+              <span class="product-price">$3.95</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="Customize Green Tea Lemonade" id="menu-btn-5">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 6: Hot Teas -->
+        <article class="product-card menu-item-card cat-tea" id="menu-item-6">
+          <div class="product-image-wrapper">
+            <img src="images/greentea.png" alt="Classic Chai Latte" class="product-img" style="filter: hue-rotate(50deg);">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Chai Tea Latte</h3>
+            <p class="product-desc">Black tea infused with cardamom, cinnamon, black pepper, and steamed milk.</p>
+            <div class="product-footer">
+              <span class="product-price">$4.65</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="Customize Chai Tea Latte" id="menu-btn-6">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 7: Bakery & Pastries -->
+        <article class="product-card menu-item-card cat-pastries" id="menu-item-7">
+          <span class="product-badge">New</span>
+          <div class="product-image-wrapper">
+            <img src="images/croissant.png" alt="Chocolate Cookie" class="product-img" style="filter: sepia(0.6) saturate(1.2);">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Chocolate Cookie</h3>
+            <p class="product-desc">Delectable soft-baked cookie filled with generous chunks of rich chocolate.</p>
+            <div class="product-footer">
+              <span class="product-price">$2.95</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="Customize Chocolate Cookie" id="menu-btn-7">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Item 8: Sandwiches & Paninis -->
+        <article class="product-card menu-item-card cat-sandwiches" id="menu-item-8">
+          <div class="product-image-wrapper">
+            <img src="images/sandwich.png" alt="Bacon, Gouda & Egg" class="product-img" style="filter: saturate(0.8) brightness(0.9);">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Bacon & Gouda</h3>
+            <p class="product-desc">Sizzling applewood smoked bacon, Parmesan frittata, and melted Gouda cheese.</p>
+            <div class="product-footer">
+              <span class="product-price">$5.25</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="Customize Bacon & Gouda" id="menu-btn-8">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer" id="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-info">
+          <a href="index.html" class="footer-logo" id="footer-logo-link">
+            <span class="footer-logo-icon">S</span>
+            <span>STARBUCKS</span>
+          </a>
+          <p class="footer-tagline body-text">
+            Bringing your handcrafted favorites directly to your home or workspace with speed and care.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg class="social-icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">About Us</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">Our Heritage</a></li>
+            <li><a href="about.html" class="footer-link">Responsibility</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Order</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html" class="footer-link">Delivery Menu</a></li>
+            <li><a href="cart.html" class="footer-link">Shopping Cart</a></li>
+            <li><a href="#" class="footer-link">Track Order</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">Contact Us</a></li>
+            <li><a href="#" class="footer-link">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Starbucks Coffee Company. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#" class="footer-legal-link">Privacy Policy</a>
+          <a href="#" class="footer-legal-link">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Optional script to allow handling query parameters like ?filter=coffee in pure CSS/HTML -->
+  <script>
+    // This is optional helper logic to check URL params and check the corresponding radio button,
+    // enhancing user experience while keeping the application core logic CSS-based.
+    window.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const filter = urlParams.get('filter');
+      if (filter) {
+        const radioButton = document.getElementById('filter-' + filter);
+        if (radioButton) {
+          radioButton.checked = true;
+        }
+      }
+    });
+  </script>
+</body>
+</html>

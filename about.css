@@ -1,0 +1,111 @@
+/* ==========================================
+   ABOUT PAGE STYLES
+   ========================================== */
+
+.about-hero {
+  background-color: var(--color-surface);
+  padding: var(--spacing-xl) 0;
+  text-align: center;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about-hero-title {
+  margin-bottom: var(--spacing-sm);
+}
+
+.about-hero-desc {
+  max-width: 600px;
+  margin: 0 auto;
+  color: var(--color-secondary);
+}
+
+/* Story Section */
+.story-section {
+  padding: var(--spacing-xl) 0;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-xl);
+  align-items: center;
+}
+
+.story-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.story-image-wrapper {
+  border-radius: var(--rounded-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  padding: var(--spacing-md);
+}
+
+.story-img {
+  width: 100%;
+  border-radius: var(--rounded-md);
+}
+
+/* Values / Pillars Section */
+.values-section {
+  background-color: var(--color-surface);
+  padding: var(--spacing-xl) 0;
+}
+
+.values-grid {
+  margin-top: var(--spacing-xl);
+}
+
+.value-card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.value-icon-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--color-neutral);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+}
+
+.value-icon {
+  width: 32px;
+  height: 32px;
+  fill: currentColor;
+}
+
+.value-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.value-desc {
+  font-size: 0.95rem;
+  color: var(--color-secondary);
+  line-height: 1.5;
+  max-width: 280px;
+}
+
+/* Responsive about page */
+@media (max-width: 1023px) {
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+  .story-image-wrapper {
+    order: -1; /* image on top on mobile/tablet */
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}

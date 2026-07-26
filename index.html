@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Experience the signature taste of Starbucks delivered directly to your doorstep. Hot coffees, refreshing cold drinks, pastries, and savory paninis.">
+  <title>Starbucks Delivery — Freshly Crafted, Delivered Fast</title>
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVBAR
+       ========================================== -->
+  <header class="header">
+    <div class="container navbar-container">
+      <a href="index.html" class="logo" id="nav-logo-link">
+        <span class="logo-icon">S</span>
+        <span>STARBUCKS</span>
+      </a>
+      
+      <!-- Checkbox hack for mobile menu -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-icon" id="hamburger-menu-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link active" id="nav-home-link">Home</a>
+        <a href="menu.html" class="nav-link" id="nav-menu-link">Menu</a>
+        <a href="about.html" class="nav-link" id="nav-about-link">About Us</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-btn" id="nav-cart-btn" aria-label="Shopping Cart">
+          <svg class="cart-icon" viewBox="0 0 24 24">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge">2</span>
+        </a>
+        <!-- Using secondary button to satisfy "exactly one tertiary button per screen" constraint -->
+        <a href="menu.html" class="btn-secondary" id="nav-order-btn">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" id="hero-section">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="label-text hero-subtitle">Now Delivering</span>
+        <h1 class="display-text">Freshly Crafted, Delivered Fast</h1>
+        <p class="hero-description body-text">
+          Enjoy your favorite Starbucks beverages, warm pastries, and savory breakfast sandwiches handcrafted and brought straight to you.
+        </p>
+        <!-- This is the single Tertiary CTA for this viewport -->
+        <a href="menu.html" class="btn-primary" id="hero-cta-btn">Explore Menu</a>
+      </div>
+      <div class="hero-image-container">
+        <div class="hero-circle"></div>
+        <img src="images/hero_coffee_delivery.png" alt="Starbucks Coffee and Croissant Delivery" class="hero-img" id="hero-main-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CATEGORIES SECTION
+       ========================================== -->
+  <section class="categories-section section-padding" id="categories-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="label-text body-secondary">Browse by</span>
+        <h2 class="h1-text">Favorite Categories</h2>
+      </div>
+      
+      <div class="categories-container">
+        <a href="menu.html?filter=coffee" class="category-card" id="cat-card-coffee">
+          <span class="body-text" style="font-weight: 600;">Coffee</span>
+        </a>
+        <a href="menu.html?filter=tea" class="category-card" id="cat-card-tea">
+          <span class="body-text" style="font-weight: 600;">Hot Teas</span>
+        </a>
+        <a href="menu.html?filter=pastries" class="category-card" id="cat-card-pastries">
+          <span class="body-text" style="font-weight: 600;">Pastries</span>
+        </a>
+        <a href="menu.html?filter=sandwiches" class="category-card" id="cat-card-sandwiches">
+          <span class="body-text" style="font-weight: 600;">Sandwiches</span>
+        </a>
+        <a href="menu.html?filter=cold-drinks" class="category-card" id="cat-card-cold">
+          <span class="body-text" style="font-weight: 600;">Cold Drinks</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       POPULAR ITEMS SECTION
+       ========================================== -->
+  <section class="popular-section section-padding" id="popular-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="label-text body-secondary">Customer Favorites</span>
+        <h2 class="h1-text">Popular Right Now</h2>
+      </div>
+      
+      <div class="grid-cols-4 product-grid">
+        <!-- Card 1 -->
+        <article class="product-card" id="prod-card-1">
+          <span class="product-badge">Bestseller</span>
+          <div class="product-image-wrapper">
+            <img src="images/latte.png" alt="Caffè Latte" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Caffè Latte</h3>
+            <p class="product-desc">Rich, full-bodied espresso in steamed milk with a smooth layer of foam.</p>
+            <div class="product-footer">
+              <span class="product-price">$4.25</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="View Latte Details" id="prod-btn-1">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="product-card" id="prod-card-2">
+          <div class="product-image-wrapper">
+            <img src="images/frappuccino.png" alt="Caramel Frappuccino" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Caramel Frappuccino</h3>
+            <p class="product-desc">Caramel syrup combined with coffee, milk and ice, topped with whipped cream.</p>
+            <div class="product-footer">
+              <span class="product-price">$5.45</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="View Frappuccino Details" id="prod-btn-2">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="product-card" id="prod-card-3">
+          <div class="product-image-wrapper">
+            <img src="images/croissant.png" alt="Butter Croissant" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Butter Croissant</h3>
+            <p class="product-desc">Classic butter croissant with a golden, flaky crust and soft, warm interior.</p>
+            <div class="product-footer">
+              <span class="product-price">$3.45</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="View Croissant Details" id="prod-btn-3">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="product-card" id="prod-card-4">
+          <div class="product-image-wrapper">
+            <img src="images/sandwich.png" alt="Tomato Mozzarella Panini" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Tomato Panini</h3>
+            <p class="product-desc">Roasted tomatoes, mozzarella, spinach, and basil pesto toasted on focaccia.</p>
+            <div class="product-footer">
+              <span class="product-price">$6.75</span>
+              <a href="item-detail.html" class="btn-add-cart" aria-label="View Panini Details" id="prod-btn-4">
+                <svg class="btn-add-cart-icon" viewBox="0 0 24 24">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       HOW IT WORKS SECTION
+       ========================================== -->
+  <section class="steps-section section-padding" id="steps-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="label-text body-secondary">Simple & Reliable</span>
+        <h2 class="h1-text">How Delivery Works</h2>
+      </div>
+      
+      <div class="steps-grid">
+        <div class="step-card" id="step-1">
+          <div class="step-number">1</div>
+          <h3 class="step-title">Order on the App</h3>
+          <p class="step-desc">Select your favorite beverages and food items, customize them to your liking.</p>
+        </div>
+        <div class="step-card" id="step-2">
+          <div class="step-number">2</div>
+          <h3 class="step-title">Freshly Prepared</h3>
+          <p class="step-desc">Our skilled baristas handcraft your order fresh the moment it is confirmed.</p>
+        </div>
+        <div class="step-card" id="step-3">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Fast Doorstep Delivery</h3>
+          <p class="step-desc">Our delivery partners bring your orders sealed and warm directly to you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TESTIMONIALS SECTION
+       ========================================== -->
+  <section class="testimonials-section section-padding" id="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="label-text body-secondary">Feedback</span>
+        <h2 class="h1-text">What Our Customers Say</h2>
+      </div>
+      
+      <div class="grid-cols-3 testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="card testimonial-card" id="testimonial-1">
+          <p class="testimonial-quote body-text">
+            "The delivery was incredibly fast, and my cappuccino was still piping hot when it arrived! Perfect experience."
+          </p>
+          <div class="testimonial-user">
+            <div>
+              <p class="testimonial-name">Sarah Jenkins</p>
+              <p class="testimonial-role">Loyal Customer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="card testimonial-card" id="testimonial-2">
+          <p class="testimonial-quote body-text">
+            "Having my caramel frappuccino delivered directly to my office desk on hot afternoons is an absolute lifesaver."
+          </p>
+          <div class="testimonial-user">
+            <div>
+              <p class="testimonial-name">Marcus Vance</p>
+              <p class="testimonial-role">Office Professional</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="card testimonial-card" id="testimonial-3">
+          <p class="testimonial-quote body-text">
+            "Clean packaging and accurate customizations. The warm butter croissant tastes like it was just pulled from the oven."
+          </p>
+          <div class="testimonial-user">
+            <div>
+              <p class="testimonial-name">Elena Rostova</p>
+              <p class="testimonial-role">Food Blogger</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer" id="footer-section">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-info">
+          <a href="index.html" class="footer-logo" id="footer-logo-link">
+            <span class="footer-logo-icon">S</span>
+            <span>STARBUCKS</span>
+          </a>
+          <p class="footer-tagline body-text">
+            Bringing your handcrafted favorites directly to your home or workspace with speed and care.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg class="social-icon" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg class="social-icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">About Us</h4>
+          <ul class="footer-links">
+            <li><a href="about.html" class="footer-link">Our Heritage</a></li>
+            <li><a href="about.html" class="footer-link">Responsibility</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Order</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html" class="footer-link">Delivery Menu</a></li>
+            <li><a href="cart.html" class="footer-link">Shopping Cart</a></li>
+            <li><a href="#" class="footer-link">Track Order</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">Contact Us</a></li>
+            <li><a href="#" class="footer-link">FAQs</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Starbucks Coffee Company. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#" class="footer-legal-link">Privacy Policy</a>
+          <a href="#" class="footer-legal-link">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

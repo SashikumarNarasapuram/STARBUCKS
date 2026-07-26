@@ -1,0 +1,137 @@
+/* ==========================================
+   MENU PAGE STYLES
+   ========================================== */
+
+/* Menu Banner / Hero */
+.menu-banner {
+  background-color: var(--color-surface);
+  text-align: center;
+  padding: var(--spacing-xl) 0 var(--spacing-lg) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.menu-banner-title {
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Category Filter Bar */
+.menu-filter-section {
+  padding: var(--spacing-lg) 0;
+}
+
+.filter-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* Hide radio inputs completely */
+.filter-radio {
+  display: none;
+}
+
+/* List of interactive label elements */
+.filter-pills-list {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+  flex-wrap: wrap;
+}
+
+.filter-pill-label {
+  display: inline-flex;
+  align-items: center;
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  border: 1px solid var(--color-border);
+  padding: 10px 24px;
+  border-radius: var(--rounded-md);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
+}
+
+.filter-pill-label:hover {
+  background-color: var(--color-neutral);
+  transform: translateY(-1px);
+}
+
+/* CSS-only: Active filter label styling based on checked radio button */
+#filter-all:checked ~ .filter-pills-list label[for="filter-all"],
+#filter-coffee:checked ~ .filter-pills-list label[for="filter-coffee"],
+#filter-tea:checked ~ .filter-pills-list label[for="filter-tea"],
+#filter-pastries:checked ~ .filter-pills-list label[for="filter-pastries"],
+#filter-sandwiches:checked ~ .filter-pills-list label[for="filter-sandwiches"],
+#filter-cold-drinks:checked ~ .filter-pills-list label[for="filter-cold-drinks"] {
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  border-color: var(--color-primary);
+}
+
+/* Menu Grid */
+.menu-items-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Filter logic: hide items that don't match the selected radio filter */
+#filter-coffee:checked ~ .menu-items-grid .menu-item-card:not(.cat-coffee) {
+  display: none;
+}
+
+#filter-tea:checked ~ .menu-items-grid .menu-item-card:not(.cat-tea) {
+  display: none;
+}
+
+#filter-pastries:checked ~ .menu-items-grid .menu-item-card:not(.cat-pastries) {
+  display: none;
+}
+
+#filter-sandwiches:checked ~ .menu-items-grid .menu-item-card:not(.cat-sandwiches) {
+  display: none;
+}
+
+#filter-cold-drinks:checked ~ .menu-items-grid .menu-item-card:not(.cat-cold-drinks) {
+  display: none;
+}
+
+/* Grid animations / styling */
+.menu-item-card {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Menu Styles */
+@media (max-width: 1023px) {
+  .menu-items-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .menu-items-grid {
+    grid-template-columns: 1fr;
+  }
+  .filter-pills-list {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: var(--spacing-sm);
+    -webkit-overflow-scrolling: touch;
+  }
+  .filter-pill-label {
+    flex-shrink: 0;
+  }
+}
